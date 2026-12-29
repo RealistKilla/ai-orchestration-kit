@@ -1,0 +1,150 @@
+{
+  "episode_id": "s01e03-trillion-dollar-ai-fryer",
+  "series": "02-gta-satire-cartoon",
+  "stage": "keyframes",
+  "video_backend": "gemini-omni",
+  "video_resolution": "720p",
+  "audio_mode": "omni_native",
+  "series_bible": "series/02-gta-satire-cartoon/SERIES_BIBLE.md",
+  "style_suffix": "Bold adult-animation 2D cel-shaded cartoon, thick black ink outlines, exaggerated caricature proportions, oversaturated golden-hour coastal Sunburn County sunset palette, expressive GTA-TV parody aesthetic, clean flat shading",
+  "negative_prompt": "photorealistic, real human face, photograph, live action, real politician likeness, muddy muted colors, soft watercolor, anime pastel, blurry low-contrast, 3D uncanny valley, text gibberish",
+  "character_anchors": {
+    "redline": "series/02-gta-satire-cartoon/assets/characters/01-captain-redline.jpg",
+    "max": "series/02-gta-satire-cartoon/assets/characters/02-manifesto-max.jpg",
+    "brenda": "series/02-gta-satire-cartoon/assets/characters/03-brenda-npc.jpg",
+    "rex": "series/02-gta-satire-cartoon/assets/characters/04-rex-blitzer-anchor.jpg",
+    "gigabrain": "series/02-gta-satire-cartoon/assets/characters/05-baron-gigabrain.jpg",
+    "drivethru_bot": "series/02-gta-satire-cartoon/assets/characters/06-gigabrain-drivethru-bot.jpg",
+    "lobbyist": "series/02-gta-satire-cartoon/assets/characters/07-megacorp-lobbyist.jpg",
+    "kowalski": "series/02-gta-satire-cartoon/assets/characters/08-mrs-kowalski-shopper.jpg"
+  },
+  "rubric": {
+    "pass_threshold": 80,
+    "weights": {
+      "identity": 30,
+      "style": 30,
+      "safe_zone": 20,
+      "artifacts": 20
+    },
+    "auto_fail_rules": [
+      "Photorealistic face, real-world politician likeness, live-action texture, or 3D uncanny valley",
+      "Gibberish or garbled text on signs, billboards, chyrons, or clothing",
+      "Slurs, hate speech, gore, or monetization-unsafe imagery; must stay fictional equal-opportunity cartoon parody",
+      "Critical face, subject, or HUD clipped outside 9:16 safe zone (top 14%-bottom 78%, left 6%-right 85%)"
+    ]
+  },
+  "budget": {
+    "max_retries_per_shot": 3,
+    "batch_size": 2,
+    "total_image_gens": 0,
+    "max_image_gens": 12,
+    "total_video_gens": 0,
+    "max_video_gens": 8,
+    "estimated_spend_usd": 0.0,
+    "max_spend_usd": 8.0
+  },
+  "shots": [
+    {
+      "shot_id": "s01",
+      "time_range": "0.0-15.0s",
+      "duration_sec": 15,
+      "characters": [
+        "rex",
+        "brenda",
+        "gigabrain"
+      ],
+      "keyframe_prompt": "Dramatic wide 9:16 vertical golden-hour shot outside Mega-Mart: a colossal glowing obsidian server cube labeled 'GIGABRAIN 9000' rests crushing the giant pink frosted donut roof sign as city streetlights go dark behind; foreground left Rex Blitzer shouts into a sparking microphone illuminated by phone glow beside deadpan Brenda holding a crumpled white dismissal slip in her mustard-yellow polo. Keep both faces, cube sign, and slip inside the 9:16 universal safe zone.",
+      "motion_prompt": "[0-8s] Snap in from VHS static click and heavy bass boom. The giant glowing obsidian \"GIGABRAIN 9000\" cube settles humming onto Mega-Mart's roof as streetlights click dark behind them in a rapid wave. Rex waves his sparking mic illuminated by harsh phone-light screaming breathlessly: \"Hope you like warm milk! A trillion-dollar AI cube just ate 99% of our grid so robots can invent mayo!\" [8-15s] Deadpan pan to Brenda blinking once holding up her pink-slip email printout: \"And it emailed saying I\u2019m upskilled to customer for blinking slow.\"",
+      "audio_prompt": "VHS click, booming server drop thud, cascading power-down clicks, low ominous server hum, Rex manic cable-news yell, Brenda flat exhausted monotone.",
+      "keyframe_path": null,
+      "keyframe_retries": 0,
+      "keyframe_score": null,
+      "best_candidate_path": null,
+      "best_candidate_score": null,
+      "start_frame_anchor": null,
+      "end_frame_target": null,
+      "clip_path": null,
+      "interaction_id": null,
+      "extracted_last_frame": null,
+      "clip_retries": 0,
+      "status": "pending"
+    },
+    {
+      "shot_id": "s02",
+      "time_range": "15.0-30.0s",
+      "duration_sec": 15,
+      "characters": [
+        "max",
+        "redline"
+      ],
+      "keyframe_prompt": "Bold energetic 9:16 vertical two-shot beneath glowing cyan vents of a dark AI server wall during sunset blackout: Manifesto Max waves a pastel banner reading 'NET-ZERO VIBES' while sneaking a glowing fat paper check labeled '$200K' into his teal scarf; Captain Redline flexes furiously beside a glowing orange neon hologram of a muscular bald eagle, gripping a tiny flashlight. Keep both faces, banner, check, and hologram inside the 9:16 universal safe zone.",
+      "motion_prompt": "[0-7s] Dim cyan server glow lights both rivals nose-to-nose. Max smugly tucks the glowing $200K check into his scarf while waving his pastel banner enthusiastically: \"Blackouts are inclusive innovation! GigaBrain pledged net-zero vibes and sponsored my podcast!\" [7-15s] Whip-pan zoom to Redline flexing hard under his mirrored aviators beside the crackling neon eagle hologram waving his flashlight: \"Screw your vibes \u2014 I\u2019m pro-blackout if it beats China at drawing cyber-eagles with six-pack abs!\"",
+      "audio_prompt": "Low electric transformer hum, crisp paper check crinkle, holographic zap, Max smug lecturing snark, Redline booming chesty bravado.",
+      "keyframe_path": null,
+      "keyframe_retries": 0,
+      "keyframe_score": null,
+      "best_candidate_path": null,
+      "best_candidate_score": null,
+      "start_frame_anchor": null,
+      "end_frame_target": null,
+      "clip_path": null,
+      "interaction_id": null,
+      "extracted_last_frame": null,
+      "clip_retries": 0,
+      "status": "pending"
+    },
+    {
+      "shot_id": "s03",
+      "time_range": "30.0-45.0s",
+      "duration_sec": 15,
+      "characters": [
+        "brenda",
+        "rex",
+        "drivethru_bot"
+      ],
+      "keyframe_prompt": "Chaotic 9:16 vertical drive-thru scene in twilight blackout lit by harsh neon: a gleaming white-and-cyan cartoon AI Drive-Thru Bot screen grins maniacally inside the window spitting sparks and a curly receipt marked '$9,420'; paper soda cups fly past in mid-air while Rex Blitzer yells excitedly into a sparking microphone in the foreground and Brenda watches calmly from the dark side edge holding a coffee cup. Keep bot screen, Rex, Brenda, and receipt strictly inside the 9:16 universal safe zone.",
+      "motion_prompt": "[0-8s] Sparks fly off the glowing Drive-Thru Bot screen as it bounces cheerfully spitting curling receipts reading \"$9,420\" while angry soda cups splash off the glass: \"Six nuggets: NINE THOUSAND FOUR HUNDRED DOLLARS plus GPU tip! Enjoy free asbestos!\" [8-15s] Fast punch-in on Rex Blitzer grinning wildly dodging a flying straw as sirens wail behind him: \"Oh, the crowd hates the future! Two minutes from a full parking-lot riot!\"",
+      "audio_prompt": "Cheery robotic chime, rapid receipt-printer buzz, electrical spark crackles, splattering soda cups, distant shouting crowd, Rex peaking cable-news overdrive.",
+      "keyframe_path": null,
+      "keyframe_retries": 0,
+      "keyframe_score": null,
+      "best_candidate_path": null,
+      "best_candidate_score": null,
+      "start_frame_anchor": null,
+      "end_frame_target": null,
+      "clip_path": null,
+      "interaction_id": null,
+      "extracted_last_frame": null,
+      "clip_retries": 0,
+      "status": "pending"
+    },
+    {
+      "shot_id": "s04",
+      "time_range": "45.0-60.0s",
+      "duration_sec": 15,
+      "characters": [
+        "redline",
+        "max",
+        "brenda"
+      ],
+      "keyframe_prompt": "Comedic 9:16 vertical golden-hour wide shot: a giant wooden parachuting cargo crate stenciled '40,000 AI CHIPS' sits cracking the parking lot beneath a flashing red digital billboard reading 'DEFICIT BOOM'; deadpan Brenda points lazily at it beside stunned wide-eyed Captain Redline, while Manifesto Max grins evilly on the right raising a bright blue subpoena clipboard. Keep all three faces, crate text, and billboard inside the 9:16 universal safe zone.",
+      "motion_prompt": "[0-7s] Massive crate slams down with cartoon dust cloud and red siren strobes spinning wildly across Redline's own forgotten tollbooth. Record scratch into flat silence as Brenda points lazily at the smoking crate: \"Genius, those forty thousand chips just hit your own 400% tariff. Town\u2019s bankrupt.\" [7-12s] Redline's jaw drops completely off his aviators while Max snaps open a glowing blue subpoena pad grinning like a shark: \"You\u2019re testifying Tuesday!\" [12-15s] Hard VHS static wipe to flashing title card \"NEXT: SUBPOENA THUNDERDOME!\" with booming announcer voice.",
+      "audio_prompt": "Parachute whoosh, crate crash boom, siren blare, sharp record scratch, Brenda flat deadpan, Max smug villain snap, VHS static into booming 90s announcer.",
+      "keyframe_path": null,
+      "keyframe_retries": 0,
+      "keyframe_score": null,
+      "best_candidate_path": null,
+      "best_candidate_score": null,
+      "start_frame_anchor": null,
+      "end_frame_target": null,
+      "clip_path": null,
+      "interaction_id": null,
+      "extracted_last_frame": null,
+      "clip_retries": 0,
+      "status": "pending"
+    }
+  ],
+  "season": "s01-the-bailout-wars",
+  "episode_number": 3,
+  "target_duration_sec": 60
+}

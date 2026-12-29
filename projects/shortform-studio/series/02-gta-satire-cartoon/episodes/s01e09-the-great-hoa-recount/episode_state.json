@@ -1,0 +1,148 @@
+{
+  "episode_id": "s01e09-the-great-hoa-recount",
+  "series": "02-gta-satire-cartoon",
+  "stage": "keyframes",
+  "video_backend": "gemini-omni",
+  "video_resolution": "720p",
+  "audio_mode": "omni_native",
+  "series_bible": "series/02-gta-satire-cartoon/SERIES_BIBLE.md",
+  "style_suffix": "Bold adult-animation 2D cel-shaded cartoon, thick black ink outlines, exaggerated caricature proportions, oversaturated golden-hour coastal Sunburn County sunset palette, expressive GTA-TV parody aesthetic, clean flat shading",
+  "negative_prompt": "photorealistic, real human face, photograph, live action, real politician likeness, muddy muted colors, soft watercolor, anime pastel, blurry low-contrast, 3D uncanny valley, text gibberish",
+  "character_anchors": {
+    "redline": "series/02-gta-satire-cartoon/assets/characters/01-captain-redline.jpg",
+    "max": "series/02-gta-satire-cartoon/assets/characters/02-manifesto-max.jpg",
+    "brenda": "series/02-gta-satire-cartoon/assets/characters/03-brenda-npc.jpg",
+    "rex": "series/02-gta-satire-cartoon/assets/characters/04-rex-blitzer-anchor.jpg",
+    "gigabrain": "series/02-gta-satire-cartoon/assets/characters/05-baron-gigabrain.jpg",
+    "drivethru_bot": "series/02-gta-satire-cartoon/assets/characters/06-gigabrain-drivethru-bot.jpg",
+    "lobbyist": "series/02-gta-satire-cartoon/assets/characters/07-megacorp-lobbyist.jpg",
+    "kowalski": "series/02-gta-satire-cartoon/assets/characters/08-mrs-kowalski-shopper.jpg"
+  },
+  "rubric": {
+    "pass_threshold": 80,
+    "weights": {
+      "identity": 30,
+      "style": 30,
+      "safe_zone": 20,
+      "artifacts": 20
+    },
+    "auto_fail_rules": [
+      "Photorealistic face, real-world politician likeness, live-action texture, or 3D uncanny valley",
+      "Gibberish or garbled text on signs, billboards, chyrons, or clothing",
+      "Slurs, hate speech, gore, or monetization-unsafe imagery; must stay fictional equal-opportunity cartoon parody",
+      "Critical face, subject, or HUD clipped outside 9:16 safe zone (top 14%-bottom 78%, left 6%-right 85%)"
+    ]
+  },
+  "budget": {
+    "max_retries_per_shot": 3,
+    "batch_size": 2,
+    "total_image_gens": 0,
+    "max_image_gens": 12,
+    "total_video_gens": 0,
+    "max_video_gens": 8,
+    "estimated_spend_usd": 0.0,
+    "max_spend_usd": 8.0
+  },
+  "shots": [
+    {
+      "shot_id": "s01",
+      "time_range": "0.0-15.0s",
+      "duration_sec": 15,
+      "characters": [
+        "redline",
+        "max"
+      ],
+      "keyframe_prompt": "Absurd 9:16 vertical interior shot of a bright retro neon laundromat full of spinning dryers: left side Captain Redline blocks a cardboard ballot box flexing beside a metal pull-up bar and sign reading 'VOTE RULES?!'; right side Manifesto Max holds up a glowing tablet gesturing enthusiastically toward a glossy silver Wi-Fi smart-fridge displaying tiny cartoon dancing icons. Keep both faces, dryers, bar, and fridge inside the 9:16 universal safe zone.",
+      "motion_prompt": "[0-7s] Snap in from VHS click and spinning washing-machine rumble. Redline pounds his chest guarding the pull-up bar barking: \"Two IDs, truck title, and thirty push-ups to vote!\" [7-15s] Whip-pan to Max doing an awkward wiggle beside the glowing smart-fridge waving his tablet smugly: \"Simply submit a fourteen-day ranked-choice smart-fridge interpretive dance!\"",
+      "audio_prompt": "VHS click, tumbling dryer thump, metal bar clank, smart-fridge chime, Redline strict boot-camp bark, Max dizzying bureaucratic cheer.",
+      "keyframe_path": null,
+      "keyframe_retries": 0,
+      "keyframe_score": null,
+      "best_candidate_path": null,
+      "best_candidate_score": null,
+      "start_frame_anchor": null,
+      "end_frame_target": null,
+      "clip_path": null,
+      "interaction_id": null,
+      "extracted_last_frame": null,
+      "clip_retries": 0,
+      "status": "pending"
+    },
+    {
+      "shot_id": "s02",
+      "time_range": "15.0-30.0s",
+      "duration_sec": 15,
+      "characters": [
+        "rex",
+        "redline",
+        "max"
+      ],
+      "keyframe_prompt": "Shock-comedy 9:16 vertical laundromat shot: center-top glows a huge crisp election bar chart reading '9% VS 82%' with two tiny red and green bars crushed beside a gigantic gold bar; foreground Rex Blitzer yells jubilantly waving his sparking microphone while Captain Redline and Manifesto Max drop their clipboards mouths gaping wide in pure comic horror. Keep all three faces and chart inside the 9:16 universal safe zone.",
+      "motion_prompt": "[0-8s] Huge glowing bar chart shoots upward with triumphant brass fanfare as Rex points wildly howling: \"Both clowns buried at nine percent \u2014 mystery write-in leads at EIGHTY-TWO!\" [8-15s] Rapid smash-zoom double scream \u2014 Redline turns purple yelling \"RIGGED!\" and Max flings his scarf upward screaming \"Russian disinformation against my vibes!\"",
+      "audio_prompt": "Breaking brass fanfare, rising cartoon slide-whistle, clattering clipboards, Rex hysterical triumph, synchronized frantic denial yells.",
+      "keyframe_path": null,
+      "keyframe_retries": 0,
+      "keyframe_score": null,
+      "best_candidate_path": null,
+      "best_candidate_score": null,
+      "start_frame_anchor": null,
+      "end_frame_target": null,
+      "clip_path": null,
+      "interaction_id": null,
+      "extracted_last_frame": null,
+      "clip_retries": 0,
+      "status": "pending"
+    },
+    {
+      "shot_id": "s03",
+      "time_range": "30.0-45.0s",
+      "duration_sec": 15,
+      "characters": [
+        "redline",
+        "max"
+      ],
+      "keyframe_prompt": "Darkly hilarious 9:16 vertical golden-hour curb shot outside the laundromat: Captain Redline and Manifesto Max stand side-by-side flashing identical manic cartoon grins holding a brown cardboard box labeled 'BALLOTS' directly over the rotating mouth of a bright orange cement mixer truck; a crisp golden ribbon graphic reads 'BIPARTISAN!'. Keep both faces, box, and mixer drum inside the 9:16 universal safe zone.",
+      "motion_prompt": "[0-8s] Cement mixer rumbles loud outside while Redline and Max beam warmly arm-in-arm tilting the cardboard ballot box over the chute; Max speaks solemnly: \"Voters didn\u2019t get us \u2014 lock the box in concrete for their safety!\" [8-15s] Redline pats Max's shoulder wiping a proud tear grinning wickedly: \"Amen! Nothing saves democracy like ditching ballots when we lose!\"",
+      "audio_prompt": "Loud churning cement mixer, warm cheesy patriotic violin swell played straight over pure corruption, calm sincere bipartisan harmony.",
+      "keyframe_path": null,
+      "keyframe_retries": 0,
+      "keyframe_score": null,
+      "best_candidate_path": null,
+      "best_candidate_score": null,
+      "start_frame_anchor": null,
+      "end_frame_target": null,
+      "clip_path": null,
+      "interaction_id": null,
+      "extracted_last_frame": null,
+      "clip_retries": 0,
+      "status": "pending"
+    },
+    {
+      "shot_id": "s04",
+      "time_range": "45.0-60.0s",
+      "duration_sec": 15,
+      "characters": [
+        "rex",
+        "brenda"
+      ],
+      "keyframe_prompt": "Iconic 9:16 vertical golden-hour finale-setup shot: Rex Blitzer leaps excitedly pulling a black tarp off a glowing neon scoreboard reading 'BRENDA 82%' beneath a crisp red digital clock showing '00:05:00'; sitting completely calm atop the orange cement-mixer fender on the right, deadpan Brenda sips from her white paper coffee cup wearing her crooked visor. Keep both faces, scoreboard, and clock inside the 9:16 universal safe zone.",
+      "motion_prompt": "[0-8s] Record scratch as Rex whips the black tarp flying revealing \"BRENDA 82%\" glowing huge! Brenda takes one tiny sip sitting atop the cement mixer: \"I didn\u2019t run. They wrote \u2018tired lady with receipt.\u2019 Vault opens in five.\" [8-12s] Red clock ticks loud to 00:05:00 as Rex screams straight into the lens: \"MIDNIGHT SHOWDOWN!\" [12-15s] Hard VHS static wipe to golden card \"NEXT: FINALE!\" with booming announcer voice.",
+      "audio_prompt": "Record scratch, flying tarp snap, loud countdown tick-tock, Brenda bone-dry deadpan, Rex screaming crescendo, VHS static snap into deep 90s announcer.",
+      "keyframe_path": null,
+      "keyframe_retries": 0,
+      "keyframe_score": null,
+      "best_candidate_path": null,
+      "best_candidate_score": null,
+      "start_frame_anchor": null,
+      "end_frame_target": null,
+      "clip_path": null,
+      "interaction_id": null,
+      "extracted_last_frame": null,
+      "clip_retries": 0,
+      "status": "pending"
+    }
+  ],
+  "season": "s01-the-bailout-wars",
+  "episode_number": 9,
+  "target_duration_sec": 60
+}

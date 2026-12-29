@@ -1,0 +1,99 @@
+{
+  "dismissed": {
+    "findSkillsPrompt": true
+  },
+  "lastSelectedAgents": [
+    "amp",
+    "antigravity",
+    "antigravity-cli",
+    "cline",
+    "codex",
+    "cursor",
+    "deepagents",
+    "gemini-cli",
+    "github-copilot",
+    "kimi-code-cli",
+    "opencode",
+    "warp",
+    "zed"
+  ],
+  "skills": {
+    "agent-device": {
+      "installedAt": "2026-08-24T13:50:02.586Z",
+      "skillFolderHash": "6a74e86df5b4c1b6561c5ad2d72e71da7b794735",
+      "skillPath": "skills/agent-device/SKILL.md",
+      "source": "callstack/agent-device",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/callstack/agent-device.git",
+      "updatedAt": "2026-08-24T13:50:02.586Z"
+    },
+    "android-emulator": {
+      "installedAt": "2026-08-24T13:50:02.594Z",
+      "skillFolderHash": "7b185d156e0a1daf814ce1303e7d0dfa965b78d2",
+      "skillPath": "skills/android-emulator/SKILL.md",
+      "source": "callstack/agent-device",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/callstack/agent-device.git",
+      "updatedAt": "2026-08-24T13:50:02.594Z"
+    },
+    "design-taste-frontend": {
+      "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "installedAt": "2026-12-09T22:51:18.109Z",
+      "pluginName": "taste-skill",
+      "skillFolderHash": "90f92ba7a3ce514cf85a2809583712dbd14106ea",
+      "skillPath": "skills/taste-skill/SKILL.md",
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Leonxlnx/taste-skill.git",
+      "updatedAt": "2026-12-09T22:51:18.109Z"
+    },
+    "dogfood": {
+      "installedAt": "2026-08-24T13:50:02.601Z",
+      "skillFolderHash": "d081d01713d306595bb0a492ad6d41228eadeef7",
+      "skillPath": "skills/dogfood/SKILL.md",
+      "source": "callstack/agent-device",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/callstack/agent-device.git",
+      "updatedAt": "2026-08-24T13:50:02.601Z"
+    },
+    "find-skills": {
+      "installedAt": "2026-08-24T13:50:05.416Z",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "updatedAt": "2026-08-24T13:50:05.416Z"
+    },
+    "image-to-code": {
+      "commit": "beb16b0d0f4dae9a6f5cb04ea41e97b93a54ab8e",
+      "installedAt": "2026-12-09T22:52:19.580Z",
+      "skillFolderHash": "701b3cb89c061fcf98a98f639e0b0b5c0b492479",
+      "skillPath": "skills/image-to-code/SKILL.md",
+      "source": "Leonxlnx/imagegen-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Leonxlnx/imagegen-skills.git",
+      "updatedAt": "2026-12-09T22:52:19.580Z"
+    },
+    "ios-simulator": {
+      "installedAt": "2026-08-24T13:50:02.607Z",
+      "skillFolderHash": "f97caae14c39f1468973d72b66d452c20328c098",
+      "skillPath": "skills/ios-simulator/SKILL.md",
+      "source": "callstack/agent-device",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/callstack/agent-device.git",
+      "updatedAt": "2026-08-24T13:50:02.607Z"
+    },
+    "web-design-guidelines": {
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "installedAt": "2026-12-09T22:52:02.776Z",
+      "skillFolderHash": "8ff770c9b25b9fdb5a97503fc98d86b723813031",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/agent-skills.git",
+      "updatedAt": "2026-12-09T22:52:02.776Z"
+    }
+  },
+  "version": 3
+}

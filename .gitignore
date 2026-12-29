@@ -1,0 +1,52 @@
+# Secrets & machine-local configs (NEVER commit these!)
+.env
+.env.*
+!.env.example
+mcp_config.json
+config.json
+secrets.enc.json
+mcp_oauth_tokens.json
+
+# Rendered video, audio, and image binaries
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.psd
+*.ai
+*.blend
+*.blend1
+
+# Raw & export asset folders
+assets/raw/*
+assets/exports/*
+!assets/raw/.gitkeep
+!assets/exports/.gitkeep
+!**/assets/.gitkeep
+
+# Heavy local toolchains, dependencies, and caches
+ComfyUI/
+tools/
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.claude/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store

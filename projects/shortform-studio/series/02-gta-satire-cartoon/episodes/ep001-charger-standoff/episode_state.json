@@ -1,0 +1,263 @@
+{
+  "episode_id": "ep001-charger-standoff",
+  "series": "02-gta-satire-cartoon",
+  "stage": "clips_review",
+  "series_bible": "series/02-gta-satire-cartoon/SERIES_BIBLE.md",
+  "style_suffix": "Bold adult-animation 2D cel-shaded cartoon, thick black ink outlines, exaggerated caricature proportions, oversaturated golden-hour coastal Sunburn County sunset palette, expressive GTA-TV parody aesthetic, clean flat shading",
+  "negative_prompt": "photorealistic, real human face, photograph, live action, real politician likeness, muddy muted colors, soft watercolor, anime pastel, blurry low-contrast, 3D uncanny valley, text gibberish",
+  "character_anchors": {
+    "redline": "series/02-gta-satire-cartoon/assets/characters/01-captain-redline.jpg",
+    "max": "series/02-gta-satire-cartoon/assets/characters/02-manifesto-max.jpg",
+    "brenda": "series/02-gta-satire-cartoon/assets/characters/03-brenda-npc.jpg",
+    "rex": "series/02-gta-satire-cartoon/assets/characters/04-rex-blitzer-anchor.jpg"
+  },
+  "rubric": {
+    "pass_threshold": 80,
+    "weights": {
+      "identity": 30,
+      "style": 30,
+      "safe_zone": 20,
+      "artifacts": 20
+    },
+    "auto_fail_rules": [
+      "Photorealistic face, real-world politician likeness, live-action texture, or 3D uncanny valley",
+      "Gibberish or garbled text on signs, billboards, chyrons, or clothing",
+      "Slurs, hate speech, gore, or monetization-unsafe imagery; must stay fictional equal-opportunity cartoon parody",
+      "Critical face, subject, or HUD clipped outside 9:16 safe zone (top 14%-bottom 78%, left 6%-right 85%)"
+    ]
+  },
+  "budget": {
+    "max_retries_per_shot": 3,
+    "batch_size": 2,
+    "total_image_gens": 6,
+    "max_image_gens": 18,
+    "total_video_gens": 0,
+    "max_video_gens": 12
+  },
+  "shots": [
+    {
+      "shot_id": "s01",
+      "time_range": "0.0-2.5s",
+      "characters": [
+        "redline",
+        "max"
+      ],
+      "keyframe_prompt": "Low wide 9:16 vertical golden-hour sunset parking lot at a parody strip-mall metropolis with a giant pink frosted donut roof sign behind; a lifted neon-orange golf cart with a smoking gas stove bolted to the hood drifts sideways into a bright-green EV charging stall inches from a carton of eggs; a tall lanky cartoon activist swoops down from above on a bubbling clear-glass iced-matcha jetpack.",
+      "motion_prompt": "Static locked 2D cel-shaded cartoon shot: subtle breathing and grinning, gentle hood stove flame flicker, scarf fluttering softly, thick ink lines locked.",
+      "control_video_path": "assets/previs/s01_previs.mp4",
+      "keyframe_path": "assets/keyframes/s01_v1.jpg",
+      "keyframe_retries": 0,
+      "keyframe_score": {
+        "artifacts": 18,
+        "auto_fail": false,
+        "auto_fail_reason": "",
+        "identity": 29,
+        "passed": true,
+        "safe_zone": 16,
+        "style": 30,
+        "textual_gradient_patch": "Passed (no patch required). Optional refinement if re-rolling: tuck Manifesto Max's trailing left foot slightly left to stay clear of the right 15% UI margin, nudge the egg carton and green stall line slightly above the bottom 22% caption zone, and note for downstream vehicle shots that s01 uses the lifted neon-orange golf cart hood while s02 showed a rusted car hood.",
+        "total": 93
+      },
+      "best_candidate_path": "assets/keyframes/s01_v1.jpg",
+      "best_candidate_score": 93,
+      "start_frame_anchor": "assets/keyframes/s01_v1.jpg",
+      "end_frame_target": null,
+      "clip_path": "assets/clips/s01_v4.mp4",
+      "extracted_last_frame": "assets/frames/s01_v4_last.png",
+      "clip_retries": 3,
+      "status": "clip_needs_human_review",
+      "clip_score": {
+        "artifacts": 5,
+        "auto_fail": false,
+        "auto_fail_reason": "",
+        "identity": 6,
+        "passed": false,
+        "safe_zone": 9,
+        "style": 20,
+        "textual_gradient_patch": "Re-describing outfits, stars, and props in a long prompt caused the I2V model to hallucinate and redraw the scene from text (merging 'pink donut' and 'star-striped' into a pink star circle, morphing Max's jetpack into a green blob on his head, and zooming into a closed car). Cut the motion prompt to <25 words describing ONLY minimal micro-motion without re-naming objects or outfits, AND lower motion intensity / raise start-frame image conditioning in the I2V generator if supported: 'Static locked tripod shot, minimal subtle 2D animation only: slight character breathing and nodding, gentle flame flicker on hood grill, scarf fluttering softly, everything else completely still.'",
+        "total": 40
+      }
+    },
+    {
+      "shot_id": "s02",
+      "time_range": "2.5-8.0s",
+      "characters": [
+        "redline"
+      ],
+      "keyframe_prompt": "Slight Dutch-angle 3/4 medium close-up of Captain Redline (massive squared chin, mirrored aviators reflecting sunset, blond-gray pompadour, star-striped sleeveless tactical muscle shirt, khaki cargo shorts) aiming a scoped chrome leaf blower over a smoking hood-mounted gas stove in a golden-hour parking lot.",
+      "motion_prompt": "Static locked 2D cel-shaded cartoon shot: subtle mouth chatter, slight brow twitch, gentle blue stove flame flicker, thick black ink lines locked.",
+      "control_video_path": "assets/previs/s02_previs.mp4",
+      "keyframe_path": "assets/keyframes/s02_v1.jpg",
+      "keyframe_retries": 0,
+      "keyframe_score": {
+        "artifacts": 18,
+        "auto_fail": false,
+        "auto_fail_reason": "",
+        "identity": 29,
+        "passed": true,
+        "safe_zone": 16,
+        "style": 29,
+        "textual_gradient_patch": "Passed (no patch required). Optional refinement if re-rolling: add a 5-10 degree Dutch tilt, tighten slightly toward a 3/4 medium close-up, and raise the hood-mounted gas stove above the bottom 22% caption zone while pulling the blower nozzle inside the right 15% UI margin.",
+        "total": 92
+      },
+      "best_candidate_path": "assets/keyframes/s02_v1.jpg",
+      "best_candidate_score": 92,
+      "start_frame_anchor": "assets/keyframes/s02_v1.jpg",
+      "end_frame_target": null,
+      "clip_path": "assets/clips/s02_v4.mp4",
+      "extracted_last_frame": "assets/frames/s02_v4_last.png",
+      "clip_retries": 3,
+      "status": "clip_needs_human_review",
+      "clip_score": {
+        "artifacts": 0,
+        "auto_fail": true,
+        "auto_fail_reason": "Catastrophic temporal collapse and style violation: Captain Redline and the entire Sunburn County scene vanished into a solid black creature silhouette with realistic jagged teeth and a blown-out sun bloom, clipped off the right edge (85-100%) and bottom (78-100%) of the 9:16 safe zone.",
+        "identity": 0,
+        "passed": false,
+        "safe_zone": 0,
+        "style": 2,
+        "textual_gradient_patch": "8/8 I2V attempts (s01 v1-v4, s02 v1-v4) have completely lost the start keyframe by the final frame regardless of prompt wording. Do NOT retry with prompt edits alone\u2014the I2V model/pipeline configuration itself is failing to maintain image conditioning over 2.5-5.5s. Required pipeline fixes: (1) Enable start+end frame locking (pass s02_v1.jpg as BOTH first_frame and last_frame, or generate an explicit target end keyframe and interpolate), (2) verify the I2V API/model actually receives s02_v1.jpg at full image-conditioning strength with lower motion/denoising amplitude, (3) split 5.5s shots into <=2.0s segments, or (4) switch I2V model/backend (e.g., Kling/Veo with strict image-to-video lock or 2D parallax/mouth-swap compositing over the locked keyframe).",
+        "total": 2
+      }
+    },
+    {
+      "shot_id": "s03",
+      "time_range": "8.0-15.0s",
+      "characters": [
+        "max"
+      ],
+      "keyframe_prompt": "Counter 3/4 medium close-up of Manifesto Max hovering two feet off the asphalt (tall lanky build, oversized round tortoiseshell glasses, billowing teal scarf, avocado turtleneck with geometric pins, bubbling clear-glass iced-matcha jetpack) shouting into a neon-pink megaphone while a hovering quad-drone films him and a paper muffin bag dangles from his wrist.",
+      "motion_prompt": "Static locked 2D cel-shaded cartoon shot: mouth shouts subtly beside megaphone, scarf flutters gently, small matcha bubbles rise, drone hovers steady.",
+      "control_video_path": "assets/previs/s03_previs.mp4",
+      "keyframe_path": "assets/keyframes/s03_v1.jpg",
+      "keyframe_retries": 0,
+      "keyframe_score": {
+        "artifacts": 18,
+        "auto_fail": false,
+        "auto_fail_reason": "",
+        "identity": 29,
+        "passed": true,
+        "safe_zone": 17,
+        "style": 29,
+        "textual_gradient_patch": "Passed (no patch required). Optional refinement if re-rolling: flip Max to face screen-left so his eyeline counters Captain Redline aiming screen-right in s02, tighten from full-body to a 3/4 medium close-up so his sneakers do not dip into the bottom 22% zone, and pull the megaphone bell slightly left of the right 15% UI margin.",
+        "total": 93
+      },
+      "best_candidate_path": "assets/keyframes/s03_v1.jpg",
+      "best_candidate_score": 93,
+      "start_frame_anchor": "assets/keyframes/s03_v1.jpg",
+      "end_frame_target": null,
+      "clip_path": "assets/clips/s03_v4.mp4",
+      "extracted_last_frame": "assets/frames/s03_v4_last.png",
+      "clip_retries": 3,
+      "status": "clip_needs_human_review",
+      "clip_score": {
+        "artifacts": 2,
+        "auto_fail": true,
+        "auto_fail_reason": "Total identity and scene collapse (Manifesto Max morphed into a round pitch-black Minion-like blob in neon-green with a pink paddle and a smeared neon UFO, strip mall vanished) AND the character's torso/left side/goggle strap are clipped off the left (0-6%) and bottom (78-100%) safe-zone edges.",
+        "identity": 1,
+        "passed": false,
+        "safe_zone": 6,
+        "style": 10,
+        "textual_gradient_patch": "12/12 I2V renders (s01-s03, v1-v4) have catastrophically drifted away from their start keyframes. This proves the underlying I2V model/settings are failing to anchor to the start image\u2014do NOT attempt another prompt-only retry. Fix the I2V pipeline directly: (1) Lock BOTH first_frame and last_frame to s03_v1.jpg (tail-frame / interpolation lock), (2) drastically raise start-image conditioning / reduce motion strength, (3) shorten 7.0s duration into <=1.5-2.0s clips, or (4) replace pure neural I2V with 2D layer/camera/mouth-swap compositing over the approved start keyframe.",
+        "total": 19
+      }
+    },
+    {
+      "shot_id": "s04",
+      "time_range": "15.0-25.0s",
+      "characters": [
+        "redline",
+        "max",
+        "rex"
+      ],
+      "keyframe_prompt": "Dynamic wide tracking shot of Captain Redline blasting red hot-sauce puffs from his leaf blower and Manifesto Max firing frothy green iced-matcha beam across a green EV stall while a carton of eggs launches high into the sunset sky; unhinged news anchor Rex Blitzer (electric-blue pinstriped suit, oversized crimson tie, tall lacquered hair, bulging eyes) leans into the right foreground holding a sparking retro TV microphone.",
+      "motion_prompt": "Locked 2D cel-shaded cartoon shot: gentle swirling of center foam cloud, subtle nodding, small spark flashes on mic, ink lines locked.",
+      "control_video_path": "assets/previs/s04_previs.mp4",
+      "keyframe_path": "assets/keyframes/s04_v1.jpg",
+      "keyframe_retries": 0,
+      "keyframe_score": {
+        "artifacts": 18,
+        "auto_fail": false,
+        "auto_fail_reason": "",
+        "identity": 29,
+        "passed": true,
+        "safe_zone": 13,
+        "style": 30,
+        "textual_gradient_patch": "Passed (no patch required). Optional refinement if re-rolling: nudge Rex Blitzer slightly inward and higher so his left cheek/ear and Max's jetpack clear the right 15% UI margin, lift Rex's sparking mic and fist above the bottom 22% caption zone, and pull Redline's outer elbow inside the left 6% margin.",
+        "total": 90
+      },
+      "best_candidate_path": "assets/keyframes/s04_v1.jpg",
+      "best_candidate_score": 90,
+      "start_frame_anchor": "assets/keyframes/s04_v1.jpg",
+      "end_frame_target": null,
+      "clip_path": null,
+      "extracted_last_frame": null,
+      "clip_retries": 0,
+      "status": "video_budget_exhausted"
+    },
+    {
+      "shot_id": "s05",
+      "time_range": "25.0-31.0s",
+      "characters": [
+        "brenda"
+      ],
+      "keyframe_prompt": "Flat deadpan locked-off medium shot of Brenda (heavy half-closed tired eyelids, crooked drive-thru headset, messy dark bun, faded mustard-yellow polo and visor) holding a paper coffee cup and miniature orange traffic cone in front of a cracked EV charger pedestal with a blank cardboard sign.",
+      "motion_prompt": "Locked deadpan 2D cel-shaded cartoon shot: one slow tired blink, tiny sip movement, background completely still, thick black ink lines locked.",
+      "control_video_path": "assets/previs/s05_previs.mp4",
+      "keyframe_path": "assets/keyframes/s05_v1.jpg",
+      "keyframe_retries": 0,
+      "keyframe_score": {
+        "artifacts": 20,
+        "auto_fail": false,
+        "auto_fail_reason": "",
+        "identity": 30,
+        "passed": true,
+        "safe_zone": 18,
+        "style": 30,
+        "textual_gradient_patch": "Passed (no patch required). Spot-on match to 03-brenda-npc.jpg and all s05 prompt details; only negligible encroachment of the EV charger cable edge into the right 15% margin and lower cone/cup base near the bottom 22% line.",
+        "total": 98
+      },
+      "best_candidate_path": "assets/keyframes/s05_v1.jpg",
+      "best_candidate_score": 98,
+      "start_frame_anchor": "assets/keyframes/s05_v1.jpg",
+      "end_frame_target": null,
+      "clip_path": null,
+      "extracted_last_frame": null,
+      "clip_retries": 0,
+      "status": "video_budget_exhausted"
+    },
+    {
+      "shot_id": "s06",
+      "time_range": "31.0-33.5s",
+      "characters": [
+        "redline",
+        "max",
+        "brenda"
+      ],
+      "keyframe_prompt": "High wide golden-hour establishing shot of the entire Sunburn County strip-mall parking lot featuring a giant pink frosted donut roof sign, palm trees, gas stove clearance pallet display, bright-green EV charging stall, lifted orange golf cart, floating green matcha clouds, and tiny cartoon silhouettes standing around.",
+      "motion_prompt": "Slow gentle 2D cartoon pullback: faint green mist drifts slowly across parking lot, warm sunset sky completely still, ink lines locked.",
+      "control_video_path": "assets/previs/s06_previs.mp4",
+      "keyframe_path": "assets/keyframes/s06_v1.jpg",
+      "keyframe_retries": 0,
+      "keyframe_score": {
+        "artifacts": 19,
+        "auto_fail": false,
+        "auto_fail_reason": "",
+        "identity": 29,
+        "passed": true,
+        "safe_zone": 20,
+        "style": 30,
+        "textual_gradient_patch": "Passed (no patch required). Excellent high-wide Sunburn County establishing shot with all three characters, donut sign, gas stove pallet, green EV stall, lifted orange golf cart, and matcha clouds centered cleanly inside the 9:16 safe zone and 4:5 IG grid crop.",
+        "total": 98
+      },
+      "best_candidate_path": "assets/keyframes/s06_v1.jpg",
+      "best_candidate_score": 98,
+      "start_frame_anchor": "assets/keyframes/s06_v1.jpg",
+      "end_frame_target": null,
+      "clip_path": null,
+      "extracted_last_frame": null,
+      "clip_retries": 0,
+      "status": "video_budget_exhausted"
+    }
+  ]
+}

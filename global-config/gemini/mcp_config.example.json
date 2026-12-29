@@ -1,0 +1,86 @@
+{
+  "mcpServers": {
+    "notion-mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@notionhq/notion-mcp-server"
+      ],
+      "env": {
+        "OPENAPI_MCP_HEADERS": "{\"Authorization\": \"Bearer YOUR_NOTION_TOKEN\", \"Notion-Version\": \"2022-06-28\"}"
+      }
+    },
+    "clerk": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@clerk/clerk-mcp"
+      ],
+      "env": {
+        "CLERK_SECRET_KEY": "YOUR_CLERK_SECRET_KEY",
+        "CLERK_CLIENT_ID": "YOUR_CLERK_CLIENT_ID"
+      }
+    },
+    "better-auth": {
+      "serverUrl": "https://mcp.better-auth.com/mcp"
+    },
+    "blender": {
+      "command": "<PATH_TO_SHORTFORM_STUDIO>\\tools\\blender-mcp\\venv\\Scripts\\mcp-for-blender.exe",
+      "args": [],
+      "env": {
+        "BLENDER_HOST": "localhost",
+        "BLENDER_PORT": "9876"
+      }
+    },
+    "vbox-recognizer": {
+      "serverUrl": "http://localhost:8000/mcp"
+    },
+    "figma-dev-mode-mcp-server": {
+      "serverUrl": "http://127.0.0.1:3845/mcp"
+    },
+    "chrome-devtools-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest"
+      ]
+    },
+    "StitchMCP": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://stitch.googleapis.com/mcp",
+        "--header",
+        "X-Goog-Api-Key: YOUR_GOOGLE_STITCH_API_KEY"
+      ]
+    },
+    "shadcn": {
+      "command": "npx",
+      "args": [
+        "shadcn@latest",
+        "mcp"
+      ]
+    },
+    "expo": {
+      "serverUrl": "https://mcp.expo.dev/mcp"
+    },
+    "supabase": {
+      "serverUrl": "https://mcp.supabase.com/mcp"
+    },
+    "github-mcp-server": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "-e",
+        "GITHUB_PERSONAL_ACCESS_TOKEN",
+        "ghcr.io/github/github-mcp-server"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "YOUR_GITHUB_PAT"
+      }
+    }
+  }
+}

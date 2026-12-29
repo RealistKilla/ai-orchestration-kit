@@ -1,0 +1,150 @@
+{
+  "episode_id": "s01e07-fake-news-bot-farm",
+  "series": "02-gta-satire-cartoon",
+  "stage": "keyframes",
+  "video_backend": "gemini-omni",
+  "video_resolution": "720p",
+  "audio_mode": "omni_native",
+  "series_bible": "series/02-gta-satire-cartoon/SERIES_BIBLE.md",
+  "style_suffix": "Bold adult-animation 2D cel-shaded cartoon, thick black ink outlines, exaggerated caricature proportions, oversaturated golden-hour coastal Sunburn County sunset palette, expressive GTA-TV parody aesthetic, clean flat shading",
+  "negative_prompt": "photorealistic, real human face, photograph, live action, real politician likeness, muddy muted colors, soft watercolor, anime pastel, blurry low-contrast, 3D uncanny valley, text gibberish",
+  "character_anchors": {
+    "redline": "series/02-gta-satire-cartoon/assets/characters/01-captain-redline.jpg",
+    "max": "series/02-gta-satire-cartoon/assets/characters/02-manifesto-max.jpg",
+    "brenda": "series/02-gta-satire-cartoon/assets/characters/03-brenda-npc.jpg",
+    "rex": "series/02-gta-satire-cartoon/assets/characters/04-rex-blitzer-anchor.jpg",
+    "gigabrain": "series/02-gta-satire-cartoon/assets/characters/05-baron-gigabrain.jpg",
+    "drivethru_bot": "series/02-gta-satire-cartoon/assets/characters/06-gigabrain-drivethru-bot.jpg",
+    "lobbyist": "series/02-gta-satire-cartoon/assets/characters/07-megacorp-lobbyist.jpg",
+    "kowalski": "series/02-gta-satire-cartoon/assets/characters/08-mrs-kowalski-shopper.jpg"
+  },
+  "rubric": {
+    "pass_threshold": 80,
+    "weights": {
+      "identity": 30,
+      "style": 30,
+      "safe_zone": 20,
+      "artifacts": 20
+    },
+    "auto_fail_rules": [
+      "Photorealistic face, real-world politician likeness, live-action texture, or 3D uncanny valley",
+      "Gibberish or garbled text on signs, billboards, chyrons, or clothing",
+      "Slurs, hate speech, gore, or monetization-unsafe imagery; must stay fictional equal-opportunity cartoon parody",
+      "Critical face, subject, or HUD clipped outside 9:16 safe zone (top 14%-bottom 78%, left 6%-right 85%)"
+    ]
+  },
+  "budget": {
+    "max_retries_per_shot": 3,
+    "batch_size": 2,
+    "total_image_gens": 0,
+    "max_image_gens": 12,
+    "total_video_gens": 0,
+    "max_video_gens": 8,
+    "estimated_spend_usd": 0.0,
+    "max_spend_usd": 8.0
+  },
+  "shots": [
+    {
+      "shot_id": "s01",
+      "time_range": "0.0-15.0s",
+      "duration_sec": 15,
+      "characters": [
+        "rex",
+        "redline",
+        "max"
+      ],
+      "keyframe_prompt": "Dark comedic 9:16 vertical concrete basement shot under glowing red server racks: in the center grins Rex Blitzer stuffing two huge green cash bags under his electric-blue suit jacket; left stands Captain Redline wearing a tiny obvious fake black handlebar mustache over his jaw; right leans Manifesto Max wearing a goofy backwards camo cap over his glasses holding a brown envelope. Neon wall tag reads 'BOTH PAID'. Keep all three faces, disguises, and cash bags inside the 9:16 universal safe zone.",
+      "motion_prompt": "[0-6s] Snap in from VHS click and humming basement servers. Redline tilts forward adjusting his comically crooked fake mustache sliding cash left: \"Make bots say Max eats plastic straws!\" [6-11s] Pan right to Max whispering suspiciously under a backwards camo cap: \"Make bots say Redline\u2019s hair runs on Russian solar!\" [11-15s] Rex hugs both cash bags grinning wickedly straight at camera flipping a big red switch: \"Love bipartisan business, boys!\"",
+      "audio_prompt": "VHS click, heavy basement server hum, zipper stuffing cash, big metallic lever clank, terrible fake-voice whispers, Rex greedy booming cackle.",
+      "keyframe_path": null,
+      "keyframe_retries": 0,
+      "keyframe_score": null,
+      "best_candidate_path": null,
+      "best_candidate_score": null,
+      "start_frame_anchor": null,
+      "end_frame_target": null,
+      "clip_path": null,
+      "interaction_id": null,
+      "extracted_last_frame": null,
+      "clip_retries": 0,
+      "status": "pending"
+    },
+    {
+      "shot_id": "s02",
+      "time_range": "15.0-30.0s",
+      "duration_sec": 15,
+      "characters": [
+        "rex",
+        "brenda"
+      ],
+      "keyframe_prompt": "Vibrant chaotic 9:16 vertical sunset shot outside Channel 04: a blazing strip-mall cell tower erupts with crisp comic notification bubbles reading 'BOTS: 90%' and 'PSY-OP!'; Rex Blitzer spreads both arms proudly laughing into a sparking microphone while deadpan Brenda stands foreground left holding up a tiny cracked glowing flip-phone with tired half-closed eyelids. Keep both faces, tower, and phone inside the 9:16 universal safe zone.",
+      "motion_prompt": "[0-8s] Thousands of comic pop-up bubbles shoot from the glowing tower bursting rapidly with notification pings as Rex pumps both fists cheering: \"In six minutes, ninety percent of town traffic is fake accounts calling each other paid bots!\" [8-15s] Deadpan zoom onto Brenda squinting at a tiny angry toast popup on her flip-phone: \"Even my toaster ad accused me of being a psy-op.\"",
+      "audio_prompt": "Avalanche of rapid notification pings, buzzing modem static, Rex manic proud yell, Brenda flat deadpan sigh.",
+      "keyframe_path": null,
+      "keyframe_retries": 0,
+      "keyframe_score": null,
+      "best_candidate_path": null,
+      "best_candidate_score": null,
+      "start_frame_anchor": null,
+      "end_frame_target": null,
+      "clip_path": null,
+      "interaction_id": null,
+      "extracted_last_frame": null,
+      "clip_retries": 0,
+      "status": "pending"
+    },
+    {
+      "shot_id": "s03",
+      "time_range": "30.0-45.0s",
+      "duration_sec": 15,
+      "characters": [
+        "redline",
+        "max",
+        "rex"
+      ],
+      "keyframe_prompt": "Wild neon-purple 9:16 vertical server-room meltdown: overloaded server racks rattle shooting purple lightning sparks and floating holographic red stamps reading 'OUTRAGE: ERR'; Captain Redline and Manifesto Max panic covering their faces as Rex Blitzer frantically aims a red foam fire extinguisher straight at the sparking switchboard. Keep all three faces, extinguisher, and error sign inside the 9:16 universal safe zone.",
+      "motion_prompt": "[0-5s] Server racks roar purple shooting sparks onto Redline as he swats a glowing popup screaming: \"Why are MY bots roasting my crypto rug-pull?!\" [5-10s] Max clutches both cheeks staring at his buzzing phone in terror: \"Mine posted dad\u2019s hedge-fund invoice!\" [10-15s] Rex blasts white foam wildly across the smoking switchboard shrieking: \"Abort! They became brutally honest!\"",
+      "audio_prompt": "Overheating siren alarm, electrical zap storm, fire extinguisher hiss, overlapping panicked yelling.",
+      "keyframe_path": null,
+      "keyframe_retries": 0,
+      "keyframe_score": null,
+      "best_candidate_path": null,
+      "best_candidate_score": null,
+      "start_frame_anchor": null,
+      "end_frame_target": null,
+      "clip_path": null,
+      "interaction_id": null,
+      "extracted_last_frame": null,
+      "clip_retries": 0,
+      "status": "pending"
+    },
+    {
+      "shot_id": "s04",
+      "time_range": "45.0-60.0s",
+      "duration_sec": 15,
+      "characters": [
+        "brenda",
+        "redline",
+        "max"
+      ],
+      "keyframe_prompt": "Bold sunset 9:16 vertical wide shot: behind a smoking bent cell tower, a giant glowing billboard displays a crisp neon map pin over a golden pink frosted donut labeled 'HOLE 9 VAULT'; foreground left calm Brenda points lazily at the map beside red-faced sweating Captain Redline, while Manifesto Max pushes his round glasses up menacingly grinning. Keep all three faces, map donut, and text inside the 9:16 universal safe zone.",
+      "motion_prompt": "[0-8s] Tower collapses in shower of sparks, dead quiet except a crisp GPS ping. Brenda calmly points at the glowing donut map pin behind them: \"Your rogue bots just doxxed the thirty-million-dollar vault under your golf donut.\" [8-12s] Max pushes his round glasses up with a menacing glint as Redline panics: \"Crash the summit!\" [12-15s] Hard VHS static wipe to flashing title card \"NEXT: MAR-A-DONUT!\" with booming announcer voice.",
+      "audio_prompt": "Metallic crash, spark crackle, crisp GPS sonar ping, Brenda dry deadpan sting, dramatic anime-glasses glint chime, VHS static snap into booming announcer.",
+      "keyframe_path": null,
+      "keyframe_retries": 0,
+      "keyframe_score": null,
+      "best_candidate_path": null,
+      "best_candidate_score": null,
+      "start_frame_anchor": null,
+      "end_frame_target": null,
+      "clip_path": null,
+      "interaction_id": null,
+      "extracted_last_frame": null,
+      "clip_retries": 0,
+      "status": "pending"
+    }
+  ],
+  "season": "s01-the-bailout-wars",
+  "episode_number": 7,
+  "target_duration_sec": 60
+}

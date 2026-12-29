@@ -1,0 +1,42 @@
+{
+  "shortform-publish-gate": {
+    "enabled": true,
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python ../scripts/hooks/check_publish_gate.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "shortform-auto-lint": {
+    "enabled": true,
+    "PostToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python ../scripts/hooks/auto_lint_episode.py",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  },
+  "shortform-batch-stop-check": {
+    "enabled": false,
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python ../scripts/hooks/verify_batch_state.py",
+        "timeout": 10
+      }
+    ]
+  }
+}

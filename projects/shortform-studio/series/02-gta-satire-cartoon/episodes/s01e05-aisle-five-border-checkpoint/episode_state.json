@@ -1,0 +1,149 @@
+{
+  "episode_id": "s01e05-aisle-five-border-checkpoint",
+  "series": "02-gta-satire-cartoon",
+  "stage": "keyframes",
+  "video_backend": "gemini-omni",
+  "video_resolution": "720p",
+  "audio_mode": "omni_native",
+  "series_bible": "series/02-gta-satire-cartoon/SERIES_BIBLE.md",
+  "style_suffix": "Bold adult-animation 2D cel-shaded cartoon, thick black ink outlines, exaggerated caricature proportions, oversaturated golden-hour coastal Sunburn County sunset palette, expressive GTA-TV parody aesthetic, clean flat shading",
+  "negative_prompt": "photorealistic, real human face, photograph, live action, real politician likeness, muddy muted colors, soft watercolor, anime pastel, blurry low-contrast, 3D uncanny valley, text gibberish",
+  "character_anchors": {
+    "redline": "series/02-gta-satire-cartoon/assets/characters/01-captain-redline.jpg",
+    "max": "series/02-gta-satire-cartoon/assets/characters/02-manifesto-max.jpg",
+    "brenda": "series/02-gta-satire-cartoon/assets/characters/03-brenda-npc.jpg",
+    "rex": "series/02-gta-satire-cartoon/assets/characters/04-rex-blitzer-anchor.jpg",
+    "gigabrain": "series/02-gta-satire-cartoon/assets/characters/05-baron-gigabrain.jpg",
+    "drivethru_bot": "series/02-gta-satire-cartoon/assets/characters/06-gigabrain-drivethru-bot.jpg",
+    "lobbyist": "series/02-gta-satire-cartoon/assets/characters/07-megacorp-lobbyist.jpg",
+    "kowalski": "series/02-gta-satire-cartoon/assets/characters/08-mrs-kowalski-shopper.jpg"
+  },
+  "rubric": {
+    "pass_threshold": 80,
+    "weights": {
+      "identity": 30,
+      "style": 30,
+      "safe_zone": 20,
+      "artifacts": 20
+    },
+    "auto_fail_rules": [
+      "Photorealistic face, real-world politician likeness, live-action texture, or 3D uncanny valley",
+      "Gibberish or garbled text on signs, billboards, chyrons, or clothing",
+      "Slurs, hate speech, gore, or monetization-unsafe imagery; must stay fictional equal-opportunity cartoon parody",
+      "Critical face, subject, or HUD clipped outside 9:16 safe zone (top 14%-bottom 78%, left 6%-right 85%)"
+    ]
+  },
+  "budget": {
+    "max_retries_per_shot": 3,
+    "batch_size": 2,
+    "total_image_gens": 0,
+    "max_image_gens": 12,
+    "total_video_gens": 0,
+    "max_video_gens": 8,
+    "estimated_spend_usd": 0.0,
+    "max_spend_usd": 8.0
+  },
+  "shots": [
+    {
+      "shot_id": "s01",
+      "time_range": "0.0-15.0s",
+      "duration_sec": 15,
+      "characters": [
+        "redline",
+        "brenda",
+        "kowalski"
+      ],
+      "keyframe_prompt": "Absurd bright golden-hour 9:16 vertical grocery aisle shot: sunbeams blast through high windows while Captain Redline perches dramatically atop a barricade of orange nacho boxes wearing bulky glowing green night-vision goggles strapped over his mirrored aviators, aiming a blinding flashlight at a basket of green avocados beneath a sign reading 'AISLE 5 LOCK'; foreground left calm Brenda leans tiredly holding a small white paper cup and yellow megaphone. Keep both faces, goggles, sign, and avocados inside the 9:16 universal safe zone.",
+      "motion_prompt": "[0-8s] Snap in from VHS click and megaphone squeal. Redline leaps slightly atop the nacho barricade pointing his blinding flashlight at the basket of avocados under blazing 2 PM sunshine: \"HALT! Those avocados look undocumented \u2014 drop the guac!\" [8-15s] Deadpan pan straight to Brenda blinking slowly through her half-closed lids: \"It\u2019s 2 PM, you\u2019re wearing night-vision goggles, and that\u2019s Mrs. Kowalski\u2019s insulin.\"",
+      "audio_prompt": "VHS click, screechy megaphone feedback, tactical radio static beep, Redline barked soldier parody, Brenda deadpan exhausted register.",
+      "keyframe_path": null,
+      "keyframe_retries": 0,
+      "keyframe_score": null,
+      "best_candidate_path": null,
+      "best_candidate_score": null,
+      "start_frame_anchor": null,
+      "end_frame_target": null,
+      "clip_path": null,
+      "interaction_id": null,
+      "extracted_last_frame": null,
+      "clip_retries": 0,
+      "status": "pending"
+    },
+    {
+      "shot_id": "s02",
+      "time_range": "15.0-30.0s",
+      "duration_sec": 15,
+      "characters": [
+        "max",
+        "redline"
+      ],
+      "keyframe_prompt": "Bold bright 9:16 vertical grocery produce-aisle two-shot: Manifesto Max heroically cuts yellow caution tape with giant toy scissors beneath a glittery teal banner reading 'NO BORDERS*' while his hovering quad-drone films his billowing scarf; across the red tile line stands Captain Redline smirking hard with arms crossed pointing toward a velvet rope beside Max's shiny doorway labeled 'VIP LOUNGE'. Keep both faces, banner, drone, and velvet rope inside the 9:16 universal safe zone.",
+      "motion_prompt": "[0-8s] Heroic slow-mo hair flip as Max snips the yellow caution tape dramatically beneath the glittery \"NO BORDERS*\" banner while his quad-drone circles filming: \"From kale to oat milk, this is a borderless Sanctuary Aisle!\" [8-15s] Snap-zoom onto Redline grinning wickedly thumbing toward Max's velvet rope: \"Yeah, until somebody brings a squeaky cart past your velvet rope!\"",
+      "audio_prompt": "Scissors snip, shimmering harp swell cut short by sarcastic rimshot, drone whirr, Max soaring idealistic preach, Redline mocking gruff chuckle.",
+      "keyframe_path": null,
+      "keyframe_retries": 0,
+      "keyframe_score": null,
+      "best_candidate_path": null,
+      "best_candidate_score": null,
+      "start_frame_anchor": null,
+      "end_frame_target": null,
+      "clip_path": null,
+      "interaction_id": null,
+      "extracted_last_frame": null,
+      "clip_retries": 0,
+      "status": "pending"
+    },
+    {
+      "shot_id": "s03",
+      "time_range": "30.0-45.0s",
+      "duration_sec": 15,
+      "characters": [
+        "max",
+        "rex"
+      ],
+      "keyframe_prompt": "Hilarious 9:16 vertical produce-aisle shot: sweating panicked Manifesto Max aggressively drags a giant green potted ficus tree in front of a shiny door labeled 'VIP LOUNGE' frantically tapping his smartwatch earpiece as three tiny cartoon backpack silhouettes wait baffled on the left edge; foreground right Rex Blitzer laughs wildly into his sparking microphone under a bright red graphic reading 'NIMBY ALERT'. Keep faces, door sign, tree, and alert inside the 9:16 universal safe zone.",
+      "motion_prompt": "[0-8s] Sweating bullet-drops fly off Max's forehead as he frantically slides the giant potted tree over the VIP door lock speaking rapid-fire polite panic: \"Love you spiritually, guys \u2014 bathroom\u2019s zoned for equity podcasts only. Security!\" [8-15s] Whip-pan to Rex bursting into manic laughter holding up a giant stopwatch reading 00:12: \"TWELVE SECONDS to fold faster than a cheap lawn chair!\"",
+      "audio_prompt": "Scraping ceramic pot, rapid panicked tapping, stopwatch ding, Rex hysterical roar.",
+      "keyframe_path": null,
+      "keyframe_retries": 0,
+      "keyframe_score": null,
+      "best_candidate_path": null,
+      "best_candidate_score": null,
+      "start_frame_anchor": null,
+      "end_frame_target": null,
+      "clip_path": null,
+      "interaction_id": null,
+      "extracted_last_frame": null,
+      "clip_retries": 0,
+      "status": "pending"
+    },
+    {
+      "shot_id": "s04",
+      "time_range": "45.0-60.0s",
+      "duration_sec": 15,
+      "characters": [
+        "brenda",
+        "rex",
+        "redline"
+      ],
+      "keyframe_prompt": "Dramatic 9:16 vertical store-interior shot looking down totally empty stripped grocery shelves holding a single dented green pickle jar; outside the bright glass doors red-and-orange cartoon semi-trucks reverse rapidly in smoke puffs; foreground Brenda stares flatly holding an empty paper cup beside Redline dropping his flashlight in shock and Rex yelling under flashing red siren lights reading 'NO TRUCKS'. Keep all faces, pickle jar, and sign inside the 9:16 universal safe zone.",
+      "motion_prompt": "[0-8s] Loud truck air-brakes and reversing beep-beep fade out outside the glass. Brenda glances deadpan at the lone dented pickle jar on the bare shelf: \"Supply trucks blacklisted us. We\u2019re down to expired pickles.\" [8-12s] Red siren strobes flash across the freezer glass as Rex throws both hands skyward screaming: \"MARTIAL LAW IN FROZEN FOODS!\" [12-15s] Hard VHS static wipe to flashing card \"NEXT: HR APOCALYPSE!\" with booming announcer voice.",
+      "audio_prompt": "Truck backup beeps, air-brake hiss, record scratch, Brenda flat deadpan, screaming siren, Rex peak apocalypse shout, VHS static snap into booming announcer.",
+      "keyframe_path": null,
+      "keyframe_retries": 0,
+      "keyframe_score": null,
+      "best_candidate_path": null,
+      "best_candidate_score": null,
+      "start_frame_anchor": null,
+      "end_frame_target": null,
+      "clip_path": null,
+      "interaction_id": null,
+      "extracted_last_frame": null,
+      "clip_retries": 0,
+      "status": "pending"
+    }
+  ],
+  "season": "s01-the-bailout-wars",
+  "episode_number": 5,
+  "target_duration_sec": 60
+}
